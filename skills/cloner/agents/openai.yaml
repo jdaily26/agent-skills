@@ -1,4 +1,0 @@
-interface:
-  display_name: "Clone Anyone"
-  short_description: "Create photo variations from an authorized reference"
-  default_prompt: "Use $cloner for this task."

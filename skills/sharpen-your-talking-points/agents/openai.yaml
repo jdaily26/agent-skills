@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sharpen Your Talking Points"
+  short_description: "Prepare evidence-backed answers for an interview, panel or speech"
+  default_prompt: "Use $sharpen-your-talking-points for this task."

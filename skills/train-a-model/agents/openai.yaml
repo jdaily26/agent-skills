@@ -1,0 +1,4 @@
+interface:
+  display_name: "Train a model"
+  short_description: "Prepare data, train a model and evaluate the weights"
+  default_prompt: "Use $train-a-model for this task."

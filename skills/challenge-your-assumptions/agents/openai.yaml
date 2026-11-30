@@ -1,0 +1,4 @@
+interface:
+  display_name: "Challenge Your Assumptions"
+  short_description: "Test the evidence behind your assumptions"
+  default_prompt: "Use $challenge-your-assumptions for this task."

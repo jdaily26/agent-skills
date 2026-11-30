@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find the Root Cause"
+  short_description: "Test competing explanations for a recurring problem"
+  default_prompt: "Use $find-the-root-cause for this task."

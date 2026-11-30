@@ -1,4 +1,0 @@
-interface:
-  display_name: "Challenge Your Assumptions"
-  short_description: "Test the evidence behind your assumptions"
-  default_prompt: "Use $rethink for this task."

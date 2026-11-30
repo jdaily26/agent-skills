@@ -1,4 +1,0 @@
-interface:
-  display_name: "Build a Launch-Ready Business"
-  short_description: "Build a working app, brand and launch materials"
-  default_prompt: "Use $business-launch-agent for this task."

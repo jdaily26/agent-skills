@@ -1,4 +1,0 @@
-interface:
-  display_name: "Simulate Survey Responses"
-  short_description: "Pilot survey questions with synthetic respondents"
-  default_prompt: "Use $synthetic-study-simulator for this task."

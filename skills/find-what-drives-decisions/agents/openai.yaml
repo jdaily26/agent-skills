@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find What Drives Decisions"
+  short_description: "Find the friction, timing or incentives that shape a choice"
+  default_prompt: "Use $find-what-drives-decisions for this task."

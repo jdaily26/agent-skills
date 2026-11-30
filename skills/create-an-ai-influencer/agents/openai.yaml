@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create an AI Influencer"
+  short_description: "Build a fictional persona and a 30-post story arc"
+  default_prompt: "Use $create-an-ai-influencer for this task."

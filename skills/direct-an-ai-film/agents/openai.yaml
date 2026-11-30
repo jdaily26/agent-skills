@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct an AI Film"
+  short_description: "Direct shots and maintain continuity across AI video"
+  default_prompt: "Use $direct-an-ai-film for this task."

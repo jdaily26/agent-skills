@@ -1,4 +1,0 @@
-interface:
-  display_name: "Play Chess"
-  short_description: "Choose your next move and prepare for the likely reply"
-  default_prompt: "Use $playchess for this task."
