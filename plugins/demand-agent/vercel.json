@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/widget",
+  "functions": {
+    "api/index.ts": { "maxDuration": 60 }
+  },
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api" },
+    { "source": "/health", "destination": "/api" },
+    { "source": "/.well-known/:path*", "destination": "/api" },
+    { "source": "/api/cron/:path*", "destination": "/api" },
+    { "source": "/api/webhooks/:path*", "destination": "/api" },
+    { "source": "/api/admin/:path*", "destination": "/api" }
+  ],
+  "crons": [{ "path": "/api/cron/monitors", "schedule": "0 * * * *" }]
+}

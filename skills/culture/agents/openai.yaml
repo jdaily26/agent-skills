@@ -1,0 +1,4 @@
+interface:
+  display_name: "Culture Pulse"
+  short_description: "Investigate public sentiment and everyday experience"
+  default_prompt: "Use $culture for this task."

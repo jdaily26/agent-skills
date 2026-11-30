@@ -1,0 +1,9 @@
+{
+  "name": "local-memory-map",
+  "version": "1.0.0",
+  "description": "Explore selected Markdown notes in a local interactive map.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Connect Your Notes"
+  }
+}

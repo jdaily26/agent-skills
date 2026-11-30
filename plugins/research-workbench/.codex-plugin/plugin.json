@@ -1,0 +1,9 @@
+{
+  "name": "research-workbench",
+  "version": "1.0.0",
+  "description": "Coordinate research, evidence collection, independent critique and publication preparation.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Run a Research Study"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kalshi Weather Compounding"
+  short_description: "Scan temperature markets and reconcile weather trades"
+  default_prompt: "Use $kalshi-weather-compounding to explain the weather scan and its entry criteria."

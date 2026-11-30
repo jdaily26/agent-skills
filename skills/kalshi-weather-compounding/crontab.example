@@ -1,0 +1,19 @@
+# Kalshi weather bot schedule (all times local; the bot works in station-local
+# standard time internally). Adjust the timezone of your machine or use TZ=
+# in the crontab. Replace YOUR_USER and check `which python3` inside the venv.
+KALSHI_HOME=/home/YOUR_USER/.kalshi-weather
+
+# Settlement sync (daily, early morning)
+0 6 * * * cd "$KALSHI_HOME" && ./venv/bin/python sync_outcomes.py >> logs/sync.log 2>&1
+
+# Pending-order flusher (every 5 minutes)
+*/5 * * * * cd "$KALSHI_HOME" && ./venv/bin/python auto_trader_v2.py --flush-pending >> logs/flush.log 2>&1
+
+# Trader runs: daytime model runs
+30 0,6 * * * cd "$KALSHI_HOME" && ./venv/bin/python auto_trader_v2.py --live >> logs/cron.log 2>&1
+0 10,12,14 * * * cd "$KALSHI_HOME" && ./venv/bin/python auto_trader_v2.py --live >> logs/cron.log 2>&1
+30 12,18 * * * cd "$KALSHI_HOME" && ./venv/bin/python auto_trader_v2.py --live >> logs/cron.log 2>&1
+
+# Window D runs (after dark, decided markets, best prices of the day)
+30 20 * * * cd "$KALSHI_HOME" && ./venv/bin/python auto_trader_v2.py --live >> logs/cron.log 2>&1
+15,45 21 * * * cd "$KALSHI_HOME" && ./venv/bin/python auto_trader_v2.py --live >> logs/cron.log 2>&1

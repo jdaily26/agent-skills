@@ -1,0 +1,4 @@
+interface:
+  display_name: "LA Small Claims Assistant"
+  short_description: "Prepare evidence and paperwork for an LA small-claims case"
+  default_prompt: "Use $la-small-claims-assistant for this task."

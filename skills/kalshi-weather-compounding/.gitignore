@@ -1,0 +1,12 @@
+# Never commit credentials or live account state
+config.json
+private_key.pem
+*.pem
+trading.db
+strategy_state.json
+paper_book.jsonl
+logs/
+venv/
+PAUSE
+trader.lock
+__pycache__/

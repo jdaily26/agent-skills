@@ -1,0 +1,2 @@
+-- Demo fixtures are intentionally marked and should only be loaded in local development.
+-- Create auth users through `supabase auth` first, then use tests/fixtures.ts for visible UI data.

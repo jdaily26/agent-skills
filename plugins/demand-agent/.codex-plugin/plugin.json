@@ -1,0 +1,24 @@
+{
+  "name": "demand-agent",
+  "version": "0.1.0",
+  "description": "Find and prioritize public conversations from people already looking for what you sell.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Spot Buying Signals",
+    "shortDescription": "Find people already looking for what you sell.",
+    "longDescription": "Spot Buying Signals turns high-intent public conversations into a prioritized, explainable Demand Inbox with competitor intelligence and helpful response drafts.",
+    "category": "Business",
+    "capabilities": [
+      "Search",
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Find people looking for something like my product.",
+      "What are my best opportunities today?",
+      "What are customers saying about my competitors?"
+    ],
+    "brandColor": "#C95F2B"
+  },
+  "mcpServers": "./.mcp.json"
+}
